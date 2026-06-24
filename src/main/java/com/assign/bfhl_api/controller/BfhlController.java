@@ -13,6 +13,10 @@ public class BfhlController {
 
     @Autowired
     private BfhlService bfhlService;
+    @GetMapping("/health")
+public String health() {
+    return "OK";
+}
 
     @PostMapping
     public ResponseEntity<ResponseDTO> processData(
